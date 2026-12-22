@@ -17,6 +17,9 @@
 ## التحديثات
 تُحدَّث نسخة متجر مايكروسوفت عبر المتجر.
 
+## إعدادات البرنامج
+عند التشغيل يقرأ البرنامج ملف إعدادات عامًا من GitHub ليعرف الخصائص المتاحة وأقدم إصدار مدعوم. هذا تنزيل عادي لملف عام، ولا يرسل البرنامج معه أي معلومات عنك أو عن مستنداتك. وكما في أي اتصال بالإنترنت، يصل إلى GitHub عنوان الشبكة (IP) لجهازك، وتسري عليه سياسة الخصوصية الخاصة بـ GitHub.
+
 ## مشاركة البيانات
 لا يبيع الناشر أي بيانات ولا يشاركها مع أطراف أخرى.
 
@@ -43,6 +46,9 @@ Usage statistics are sent only with your consent. They include how often each to
 
 ## Updates
 The Microsoft Store version is updated through the Store.
+
+## App settings
+When it starts, the app reads a public settings file from GitHub to learn which features are available and the oldest supported version. This is an ordinary download of a public file; the app sends no information about you or your documents with it. As with any internet connection, GitHub receives your device's network (IP) address, which is covered by GitHub's own privacy policy.
 
 ## Data sharing
 The publisher does not sell or share any data with third parties.
